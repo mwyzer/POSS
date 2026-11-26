@@ -1,0 +1,12 @@
+{
+  "name": "pos-fnb-lan",
+  "version": "1.0.0",
+  "description": "POS F&B multi-peran untuk jaringan lokal (kasir, waiter, dapur, admin)",
+  "type": "module",
+  "private": true,
+  "engines": { "node": ">=22.5.0" },
+  "scripts": {
+    "start": "node --no-warnings --env-file-if-exists=.env server.js",
+    "test": "node --no-warnings --test tests/api.test.js"
+  }
+}

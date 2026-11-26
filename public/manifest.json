@@ -1,0 +1,12 @@
+{
+  "name": "POS F&B LAN",
+  "short_name": "POS F&B",
+  "description": "Kasir, waiter, dapur, dan admin untuk outlet F&B di jaringan lokal.",
+  "lang": "id",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#F4F5F6",
+  "theme_color": "#C2410C"
+}
